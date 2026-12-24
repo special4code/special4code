@@ -17,7 +17,7 @@ Hi, I'm [Aleksa Piljević](https://special4code.github.io/), a senior full-stack
 * 🖥️  See my portfolio at [website](https://special4code.github.io/)
 * 📫  Reach me at [aleksa.piljevic@gmail.com](mailto:aleksa.piljevic@gmail.com)
 * 🚀  Currently working on FlySAFE platform
-* ⚡  I’m drawn to product innovation, thoughtful UI/UX design and practical uses of AI. I like exploring how automation can cut repetitive work and how small design decisions can make complex tools easier to use.
+* ⚡  I love designing simple interfaces and experimenting with AI to automate the tedious stuff.
 
 <a href="https://www.github.com/special4code" target="_blank" rel="noreferrer">![Views](https://komarev.com/ghpvc/?username=special4code&style=for-the-badge&color=14b8a6&labelColor=1c1917&logo=github)</a>
 
