@@ -11,7 +11,7 @@ Aleksa Piljevic {
 }
 ```
 
-Hi, I'm [Aleksa Piljevic](https://aleksapiljevic.com/), a passionate senior Full Stack web developer from Serbia. My passion for software lies in dreaming up ideas and making them come true with elegant interfaces. I take great care in the experience, architecture, and code quality of the things I build.
+Hi, I'm [Aleksa Piljević](https://aleksapiljevic.com/), a senior full-stack developer from Zrenjanin, Serbia. I’ve spent 12+ years building websites and web applications, from online stores for fashion brands to tools that help travelers compare private charter flights. I love taking a rough idea and figuring out how it should work, from the way the data is organized in MySQL to the choices someone sees on screen. I work mostly with PHP, Laravel and React, and I care as much about making the code easy to change as I do about making the interface easy to use.
 
 * 🌍  Based in Serbia
 * 🖥️  See my portfolio at [website](https://aleksapiljevic.com/)
