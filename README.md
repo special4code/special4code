@@ -45,15 +45,3 @@ Hi, I'm [Aleksa Piljević](https://special4code.github.io/), a senior full-stack
 <a href="https://dev.to/special4code" rel="nofollow"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" width="32" height="32" style="max-width: 100%;"></a>
 <a href="https://www.github.com/special4code" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/aleksapiljevic" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.dribbble.com/special4code" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/dribbble.svg" width="32" height="32" /></a> <a href="https://www.facebook.com/alexa.piljevic" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /></a> <a href="http://www.instagram.com/aleksa.piljevic" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a></p>
 
-<details>
-<summary>📈 My GitHub Stats</summary>
-  
-<br>
-  
-<a href="http://www.github.com/special4code"><img src="https://github-readme-stats.vercel.app/api?username=special4code&show_icons=true&hide=contribs&count_private=true&title_color=ffffff&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Aleksa Piljevic's GitHub stats" /></a>
-
-<a href="http://www.github.com/special4code"><img src="https://github-readme-streak-stats.herokuapp.com/?user=special4code&stroke=ffffff&background=1c1917&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Aleksa Piljevic's most used GitHub Languages" /></a>
-
-<a href="http://www.github.com/special4code"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=special4code&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="Aleksa Piljevic's GitHub Commits Graph" /></a>
-
-</details>
