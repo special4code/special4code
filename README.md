@@ -1,21 +1,23 @@
-## Hi, I’m Aleksa Piljević 👋
+### Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> my name is Aleksa
+=======================
 
-I’m a senior full-stack developer based in Zrenjanin, Serbia. I’ve spent 12+ years building web applications and APIs, including software for private aviation.
+```json
+Aleksa Piljevic {
+  "job":      "Senior Web Developer",
+  "country":  "Serbia",
+  "city":     "Zrenjanin (RS)",
+  "stack":    ["React JS", "Next JS", "MERN", "JavaScript", "PHP", "Laravel", "HTML5", "CSS", "Post CSS", "SASS", "MySQL", "SQL", "MongoDB", "WordPress", "REST APIs", "..."],
+  "interest": ["Clean", "Minimal", "Fast", "Testing", "OS X", "..."]
+}
+```
 
-I’m currently working on the **FlySAFE platform**.
+Hi, I'm [Aleksa Piljevic](https://aleksapiljevic.com/), a passionate senior Full Stack web developer from Serbia. My passion for software lies in dreaming up ideas and making them come true with elegant interfaces. I take great care in the experience, architecture, and code quality of the things I build.
 
-[Portfolio](https://special4code.github.io/) · [LinkedIn](https://www.linkedin.com/in/aleksapiljevic/) · [Email](mailto:aleksa.piljevic@gmail.com)
-
-### Selected work
-
-- **Sparrow Jets** - Alongside the public website, I built web and mobile apps for charter clients, aircraft operators and the management team.
-- **JetASAP** - I built the website and charter search app, where travelers could compare flight options and find empty legs. I also helped design the database and build the API.
-
-### How I work
-
-I work mostly with PHP, Laravel and MySQL on the backend, and React and Next.js on the frontend. My favorite part is figuring out how the data fits together, from the database schema to what someone sees on screen.
-
-Outside of work, I play guitar, hike and grow fruit.
+* 🌍  Based in Serbia
+* 🖥️  See my portfolio at [website](https://aleksapiljevic.com/)
+* 📫  Reach me at [aleksa.piljevic@gmail.com](mailto:aleksa.piljevic@gmail.com)
+* 🚀  Currently working on [Choovie Rentals](https://www.choovierentals.com/) and [Stallion Central](https://stallioncentral.com/)
+* ⚡  Software Magician
 
 <a href="https://www.github.com/special4code" target="_blank" rel="noreferrer">![Views](https://komarev.com/ghpvc/?username=special4code&style=for-the-badge&color=14b8a6&labelColor=1c1917&logo=github)</a>
 
