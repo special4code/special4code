@@ -11,12 +11,12 @@ Aleksa Piljevic {
 }
 ```
 
-Hi, I'm [Aleksa Piljević](https://aleksapiljevic.com/), a senior full-stack developer from Zrenjanin, Serbia. I’ve spent 12+ years building websites and web applications, from online stores for fashion brands to tools that help travelers compare private charter flights. I love taking a rough idea and figuring out how it should work, from the way the data is organized in MySQL to the choices someone sees on screen. I work mostly with PHP, Laravel and React, and I care as much about making the code easy to change as I do about making the interface easy to use.
+Hi, I'm [Aleksa Piljević](https://aleksapiljevic.com/), a senior full-stack developer from Zrenjanin, Serbia. I’ve spent 12+ years building websites and web applications, from online stores for fashion brands to tools that help travelers compare private charter flights. I love taking a rough idea and figuring out how it should work, from the way the data is organized in database to the choices someone sees on screen. I work mostly with PHP, Laravel and React, and I care as much about making the code easy to change as I do about making the interface easy to use.
 
 * 🌍  Based in Serbia
-* 🖥️  See my portfolio at [website](https://aleksapiljevic.com/)
+* 🖥️  See my portfolio at [website](https://special4code.github.io/)
 * 📫  Reach me at [aleksa.piljevic@gmail.com](mailto:aleksa.piljevic@gmail.com)
-* 🚀  Currently working on [Choovie Rentals](https://www.choovierentals.com/) and [Stallion Central](https://stallioncentral.com/)
+* 🚀  Currently working on FlySAFE platform
 * ⚡  Software Magician
 
 <a href="https://www.github.com/special4code" target="_blank" rel="noreferrer">![Views](https://komarev.com/ghpvc/?username=special4code&style=for-the-badge&color=14b8a6&labelColor=1c1917&logo=github)</a>
