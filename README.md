@@ -11,7 +11,7 @@ Aleksa Piljevic {
 }
 ```
 
-Hi, I'm [Aleksa Piljević](https://aleksapiljevic.com/), a senior full-stack developer from Zrenjanin, Serbia. I’ve spent 12+ years building websites and web applications, from online stores for fashion brands to tools that help travelers compare private charter flights. I love taking a rough idea and figuring out how it should work, from the way the data is organized in database to the choices someone sees on screen. I work mostly with PHP, Laravel and React, and I care as much about making the code easy to change as I do about making the interface easy to use.
+Hi, I'm [Aleksa Piljević](https://special4code.github.io/), a senior full-stack developer from Zrenjanin, Serbia. I’ve spent 12+ years building websites and web applications, from online stores for fashion brands to tools that help travelers compare private charter flights. I love taking a rough idea and figuring out how it should work, from the way the data is organized in database to the choices someone sees on screen. I work mostly with PHP, Laravel and React, and I care as much about making the code easy to change as I do about making the interface easy to use.
 
 * 🌍  Based in Serbia
 * 🖥️  See my portfolio at [website](https://special4code.github.io/)
